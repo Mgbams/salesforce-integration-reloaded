@@ -9,7 +9,7 @@
   "author": "Amit Singh",
   "license": "ISC",
   "dependencies": {
-    "express": "^4.19.2",
-    "jsforce": "^1.11.1"
+    "express": "^4.22.1",
+    "jsforce": "^3.10.10"
   }
 }
